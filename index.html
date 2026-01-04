@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amrutha Panangipalli | Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- HOME -->
+<section id="home" class="home">
+  <h1>Amrutha Panangipalli</h1>
+  <h2>AI & Data Science Undergraduate</h2>
+  <p>
+    AI and Data Science undergraduate with hands-on experience in Python,
+    machine learning, and AI-based application development.
+    Worked on real-world projects involving computer vision, deep learning,
+    and full-stack development. Motivated to learn, grow technically,
+    and contribute to impactful software solutions as a fresher.
+  </p>
+
+  <div class="buttons">
+    <button onclick="showSection('education')">Education</button>
+    <button onclick="showSection('experience')">Experience</button>
+    <button onclick="showSection('skills')">Skills</button>
+    <button onclick="showSection('projects')">Projects</button>
+    <button onclick="showSection('achievements')">Achievements</button>
+    <button onclick="showSection('certifications')">Certifications</button>
+    <button onclick="showSection('contact')">Contact</button>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Education</h3>
+    <p>
+      <strong>B.Tech in Artificial Intelligence & Data Science</strong><br />
+      Shri Vishnu Engineering College for Women, Bhimavaram<br />
+      CGPA: 7.6 | 2022 – 2026
+    </p>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Experience</h3>
+    <h4>Machine Learning Engineer | A-BAJA (Team E-Ziba Racers)</h4>
+    <ul>
+      <li>Developed a Level-2 Autonomous Vehicle integrating ADAS features.</li>
+      <li>Trained and optimized YOLO models on NVIDIA Jetson Orin using TensorRT.</li>
+      <li>Implemented lane & obstacle detection using CNN and OpenCV.</li>
+      <li>Integrated models via ROS with Jetson Orin and Arduino.</li>
+      <li>Performed dataset preprocessing and hyperparameter tuning.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Technical Skills</h3>
+    <ul>
+      <li><strong>Programming:</strong> Python</li>
+      <li><strong>AI:</strong> Data Science, Machine Learning, Deep Learning</li>
+      <li><strong>Web:</strong> HTML, CSS, JavaScript, React.js</li>
+      <li><strong>Database:</strong> MySQL</li>
+      <li><strong>OS:</strong> Windows, Ubuntu</li>
+      <li><strong>Tools:</strong> Git</li>
+      <li><strong>Embedded:</strong> Arduino, Jetson Nano, Jetson Orin, ROS</li>
+    </ul>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Projects</h3>
+
+    <h4>AI Resume Generator</h4>
+    <ul>
+      <li>Developed AI-powered resume generator using React & FastAPI.</li>
+      <li>Chat-based prompt to LaTeX resume generation using Groq LLM.</li>
+      <li>Automated PDF generation using MiKTeX.</li>
+      <li>Designed REST APIs for frontend–backend communication.</li>
+    </ul>
+    <p>
+      GitHub:
+      <a href="https://github.com/p5amruta/ai-latex-resume" target="_blank">
+        github.com/p5amruta/ai-latex-resume
+      </a>
+    </p>
+
+    <h4>AI-Driven ADAS System</h4>
+    <ul>
+      <li>Implemented braking, lane keeping, and cruise control logic.</li>
+      <li>Integrated perception & decision modules using ROS.</li>
+      <li>Achieved real-time performance on Jetson Orin.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Achievements</h3>
+    <ul>
+      <li>3rd Place overall — A-Baja 2024 (SAE India, ARAI Pune)</li>
+      <li>1st Place — Object Detection Challenge, A-Baja 2025</li>
+      <li>6th Overall — A-Baja 2025 (GARC Chennai)</li>
+    </ul>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Certifications & Training</h3>
+    <p>
+      Smart Interviews Program — Advanced training in problem-solving and coding interviews.
+    </p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section hidden">
+  <button class="home-btn" onclick="goHome()">← Home</button>
+  <div class="card">
+    <h3>Contact</h3>
+    <p>
+      📧 amrutpriy@gmail.com<br />
+      🔗 linkedin.com/in/panangipalli-amrutha-149176259<br />
+      📞 +91-9059735709
+    </p>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

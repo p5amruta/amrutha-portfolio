@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #0f172a;
+  color: #e5e7eb;
+}
+
+/* HOME */
+.home {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.home h1 {
+  font-size: 2.6rem;
+}
+
+.home h2 {
+  font-size: 1.4rem;
+  margin: 10px 0;
+  color: #93c5fd;
+}
+
+.home p {
+  max-width: 750px;
+  margin: 20px 0;
+  color: #94a3b8;
+}
+
+.buttons button {
+  margin: 6px;
+  padding: 10px 22px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* SECTIONS */
+.section {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 20px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* CARD */
+.card {
+  background: #020617;
+  border: 1px solid #1e293b;
+  border-radius: 14px;
+  padding: 40px;
+  max-width: 800px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 16px;
+}
+
+.card h4 {
+  margin-top: 20px;
+}
+
+.card p,
+.card li {
+  color: #cbd5f5;
+  line-height: 1.7;
+}
+
+.card a {
+  color: #60a5fa;
+  text-decoration: none;
+}
+
+/* HOME BUTTON */
+.home-btn {
+  position: absolute;
+  top: 30px;
+  left: 30px;
+  background: none;
+  border: none;
+  color: #60a5fa;
+  font-size: 1rem;
+  cursor: pointer;
+}
